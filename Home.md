@@ -15,6 +15,16 @@ $ git config --global user.email
 praful1611@outlook.com
 
 
+got an error
+User1@DESKTOP-FCEO5EQ MINGW64 /c/github-slideshow (main)
+$ git push --set-upstream origin my-slide
+remote: Permission to prafulpatel16/github-slideshow.git denied to rpaauto.
+fatal: unable to access 'https://github.com/prafulpatel16/github-slideshow.git/': The requested URL returned error: 403
+
+solution link
+https://stackoverflow.com/questions/7438313/pushing-to-git-returning-error-code-403-fatal-http-request-failed
+
+
 
 
 
